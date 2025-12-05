@@ -1,0 +1,27 @@
+.typing-text {
+    white-space: nowrap;
+    overflow: hidden;
+  }
+  
+  .cursor {
+    display: inline-block;
+    animation: blink 0.7s step-end infinite;
+  }
+  
+  @keyframes blink {
+    50% {
+      opacity: 0;
+    }
+  }
+  .typing-text .cursor {
+    display: inline-block;
+    animation: blink 1s infinite step-start;
+    color: white;
+  }
+  
+  @keyframes blink {
+    50% {
+      opacity: 0;
+    }
+  }
+    
